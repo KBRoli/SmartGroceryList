@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Smart Grocery List</string>
+    <string name="title_main">Grocery list</string>
+    <string name="add_item">Add item</string>
+    <string name="edit_item">Edit item</string>
+    <string name="item_name_hint">Item name</string>
+    <string name="quantity_hint">Quantity</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="error_name_required">Name is required</string>
+    <string name="delete_checked">Delete bought items</string>
+</resources>

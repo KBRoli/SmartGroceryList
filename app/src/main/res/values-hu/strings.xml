@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Bevásárlólista</string>
+    <string name="title_main">Bevásárlólista</string>
+    <string name="add_item">Tétel hozzáadása</string>
+    <string name="edit_item">Tétel szerkesztése</string>
+    <string name="item_name_hint">Tétel neve</string>
+    <string name="quantity_hint">Mennyiség</string>
+    <string name="save">Mentés</string>
+    <string name="delete">Törlés</string>
+    <string name="error_name_required">A név megadása kötelező</string>
+    <string name="delete_checked">Megvett tételek törlése</string>
+</resources>
